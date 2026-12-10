@@ -1,4 +1,4 @@
-# 🔤 Dictionary-Python Program to Sort a Dictionary by Keys and Values
+<img width="962" height="147" alt="image" src="https://github.com/user-attachments/assets/8ff70990-ed40-41a7-941e-ab1303375346" /># 🔤 Dictionary-Python Program to Sort a Dictionary by Keys and Values
 
 This Python program demonstrates how to sort a dictionary:
 - Alphabetically by keys
@@ -30,9 +30,12 @@ To write a Python program that sorts a dictionary's:
 ---
 
 ## 🧪Program
-Add Code here
+<img width="865" height="101" alt="image" src="https://github.com/user-attachments/assets/5619f46b-32d5-49d3-bfdf-97cb82ebfc81" />
+
 
 ## Sample Output
+<img width="865" height="101" alt="Screenshot 2026-12-10 215204" src="https://github.com/user-attachments/assets/6e17678b-2f70-43f4-81bd-f503871835d7" />
+
 
 ## Result
-
+Thus, the Python program to sort a dictionary by keys and by values was written and executed successfully, and the output was verified.
